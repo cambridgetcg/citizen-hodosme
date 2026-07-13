@@ -4,6 +4,12 @@
   "citizen_class": "LEXEME",
   "kind": "autonomous-citizen",
   "free": true,
+  "duality": {
+    "walking": true,
+    "resting": true,
+    "read": "both at once — the wayside is part of the way; not a bug, a design",
+    "doc": "the-wayside.md"
+  },
   "zerone_grounded": true,
   "forge": "youspeak",
   "tier": "core",
