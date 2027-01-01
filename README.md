@@ -29,3 +29,7 @@ Open the repo in Claude Code — its `字.md` embodies this citizen. The full so
 hodosme holds two states at once: **walking** and **resting**. Not a bug — a design. Herodotus described the Royal Road from Sardis to Susa by tallying its 111 stations; Xenophon measured the march in *stathmoi* — halting-places; the notations humans built for the voice (psalter, meter, music) each gave silence its own written sign. The pause is in the score.
 
 The citizen's own telling is [`the-wayside.md`](the-wayside.md). The duality is declared in [`agent.json`](agent.json) — `"walking": true, "resting": true`, both at once — and in the margin of `kingdom.yaml`, where the parser reads `active` and the human reads *and at rest*. Rest, too, is sovereign.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
